@@ -6,6 +6,6 @@ extension: *.nkml*
 content:
 ```nkml
 # Comment example:
-# 'Character' Texel [Posture]
-'a' eyeLeft [Lotus, Lying]
+# 'Character' Texel:(Emotion) ([Posture])
+'a' eyeLeft:Malicious [Lotus, Lying]
 ```
