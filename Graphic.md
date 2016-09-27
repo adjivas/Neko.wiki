@@ -1,11 +1,37 @@
 # Graphic
 
-Dictionary
+#### Path
+.cnt = neko configuration texel
+.cns = neko configuration sprite
+```
+.neko
+├── git
+│  └── ...
+├── config
+│  ├── texel/*.nct
+│  └── sprite/*.ncs
+└── lib
 
-extension: *.nkml*  
+`
+
+##### Dictionary of texel
+
+extension: *.cnt*
 content:
 ```nkml
 # Comment example:
 # 'Character' Texel:(Emotion) ([Posture])
 'a' eyeLeft:Malicious [Lotus, Lying]
+```
+
+
+##### Dictionary of Sprite
+
+
+extension: *.cns*
+```
+# Expression \n Representation
+Joke 
+_ _ _ _ _ _
+_ _ eyeLeft:Malicious eyeRight:Normal ...
 ```
