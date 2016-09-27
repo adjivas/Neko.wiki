@@ -2,7 +2,7 @@
 
 Dictionary
 
-extension: nkml.
+extension: *.nkml*  
 content:
 ```
 # Comment example:
