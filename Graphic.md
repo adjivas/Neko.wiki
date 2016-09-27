@@ -1,7 +1,7 @@
 # Graphic
 
 #### Path
-.cnt = neko configuration texel
+.cnt = neko configuration texel  
 .cns = neko configuration sprite
 ```
 .neko
