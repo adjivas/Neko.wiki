@@ -21,7 +21,7 @@ content:
 ```nkml
 # Comment example:
 # 'Character' Texel:(Emotion) ([Posture])
-'a' eyeLeft:Malicious [Lotus, Lying]
+eyeLeft('a'):Malicious [Lotus, Lying]
 ```
 
 
