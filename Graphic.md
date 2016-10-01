@@ -16,14 +16,15 @@
 
 ##### Dictionary of texel
 
-extension: *.cnt*
-content:
+extension:  
+`*.cnt*`  
+content:  
 ```nkml
-# Comment example:
-# 'Character' Texel:(Emotion) ([Posture])
-eyeLeft('a'):Malicious [Lotus, Lying, Joke]
+# Comment  
+example:  
+# Texel('Character'):Emotion [Posture]  
+eyeLeft('a'):Malicious [Lotus, Lying, Joke]  
 ```
-
 
 ##### Dictionary of Sprite
 
