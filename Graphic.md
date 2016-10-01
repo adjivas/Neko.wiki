@@ -1,8 +1,8 @@
 # Graphic
 
 #### Path
-.cnt = neko configuration texel  
-.cns = neko configuration sprite
+.cnt = neko configuration texel    
+.cns = neko configuration sprite  
 `
 .neko
 ├── git
