@@ -3,7 +3,7 @@
 #### Path
 .cnt = neko configuration texel  
 .cns = neko configuration sprite
-```
+`
 .neko
 ├── git
 │  └── ...
