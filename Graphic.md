@@ -1,6 +1,6 @@
 # Graphic
 
-#### Path
+### Path
 .cnt = neko configuration texel    
 .cns = neko configuration sprite  
 ```
@@ -14,7 +14,7 @@
 
 ```
 
-##### Dictionary of texel
+#### Dictionary of texel
 
 extension:  
 `*.cnt`  
@@ -26,7 +26,7 @@ example:
 eyeLeft('a'):Malicious [Lotus, Lying, Joke]  
 ```
 
-##### Dictionary of Sprite
+#### Dictionary of Sprite
 
 
 extension:  
