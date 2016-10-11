@@ -17,7 +17,7 @@
 ##### Dictionary of texel
 
 extension:  
-`*.cnt*`  
+`*.cnt`  
 content:  
 ```nkml
 # Comment  
@@ -29,7 +29,9 @@ eyeLeft('a'):Malicious [Lotus, Lying, Joke]
 ##### Dictionary of Sprite
 
 
-extension: *.cns*
+extension:  
+`*.cns`  
+
 ```
 # Expression \n Representation
 Joke 
