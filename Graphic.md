@@ -24,6 +24,7 @@ content:
 example:  
 # Texel('Character'):Emotion [Posture]  
 eyeLeft('a'):Malicious [Lotus, Lying, Joke]  
+eyeLeft a Malicious Lotus Lying Joke
 ```
 
 #### Dictionary of Sprite
