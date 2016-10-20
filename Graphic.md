@@ -35,7 +35,7 @@ extension:
 content:  
 ```
 # Expression \n Representation
-Joke 
+Joke (posture)
 _ _ _ _ _ _
-_ _ eyeLeft:Malicious eyeRight:Normal ...
+_ _ eyeLeft(part):Malicious(emotion) eyeRight:Normal ...
 ```
