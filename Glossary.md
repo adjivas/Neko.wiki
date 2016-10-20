@@ -1,1 +1,1 @@
- #list of terms used in the Neko software
+ ## List of terms used in the Neko software
