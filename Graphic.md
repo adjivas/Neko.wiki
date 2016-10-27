@@ -7,10 +7,9 @@
 .neko
 ├── git
 │  └── ...
-├── config
-│  ├── texel/*.nct
-│  └── sprite/*.ncs
-└── lib
+├── texel/*.nct
+├── sprite/*.ncs
+└── lib/*.{so,dylib}
 
 ```
 
